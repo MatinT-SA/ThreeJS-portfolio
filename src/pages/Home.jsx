@@ -1,17 +1,16 @@
-import { Canvas } from "@react-three/fiber"
-import { useState, Suspense, useEffect, useRef } from 'react'
-import Loader from "../components/Loader"
-import Island from '../models/Island'
-import Sky from "../models/Sky"
-import Bird from "../models/Bird"
-import Plane from "../models/Plane"
-import HomeInfo from "../components/HomeInfo"
-import lithium from '../assets/lithium.mp3'
-import { soundoff, soundon } from "../assets/icons"
-
+import { Canvas } from "@react-three/fiber";
+import { useState, Suspense, useEffect, useRef } from "react";
+import Loader from "../components/Loader";
+import Island from "../models/Island";
+import Sky from "../models/Sky";
+import Bird from "../models/Bird";
+import Plane from "../models/Plane";
+import HomeInfo from "../components/HomeInfo";
+import myImmortal from "../assets/my-immortal.mp3";
+import { soundoff, soundon } from "../assets/icons";
 
 const Home = () => {
-    const audioRef = useRef(new Audio(lithium));
+    const audioRef = useRef(new Audio(myImmortal));
     audioRef.current.volume = 0.4;
     audioRef.current.loop = true;
     const [isPlayingMusic, setIsPlayingMusic] = useState(false);
@@ -23,8 +22,8 @@ const Home = () => {
 
         return () => {
             audioRef.current.pause();
-        }
-    }, [isPlayingMusic])
+        };
+    }, [isPlayingMusic]);
 
     const [isRotating, setIsRotating] = useState(false);
     const [currentStage, setCurrentStage] = useState(1);
@@ -42,7 +41,7 @@ const Home = () => {
         }
 
         return [screenScale, screenPosition, rotation];
-    }
+    };
 
     const adjustPlaneForScreenSize = () => {
         let screenScale, screenPosition;
@@ -56,18 +55,20 @@ const Home = () => {
         }
 
         return [screenScale, screenPosition];
-    }
+    };
 
-    const [islandScale, islandPosition, islandRotation] = adjustIslandForScreenSize();
+    const [islandScale, islandPosition, islandRotation] =
+        adjustIslandForScreenSize();
 
     const [planeScale, planePosition] = adjustPlaneForScreenSize();
 
-
     return (
         <section className="w-full h-screen relative">
-            {<div className="absolute top-24 right-0 left-0 z-10 flex items-center justify-center">
-                {currentStage && <HomeInfo currentStage={currentStage} />}
-            </div>}
+            {
+                <div className="absolute top-24 right-0 left-0 z-10 flex items-center justify-center">
+                    {currentStage && <HomeInfo currentStage={currentStage} />}
+                </div>
+            }
 
             <Canvas
                 className={`w-full h-screen bg-transparent ${isRotating ? "cursor-grabbing" : "cursor-grab"}`}
@@ -76,7 +77,11 @@ const Home = () => {
                 <Suspense fallback={<Loader />}>
                     <directionalLight position={[12, 4, -3]} intensity={2} />
                     <ambientLight intensity={0.6} />
-                    <hemisphereLight skyColor="#b1e1ff" groundColor="#000000" intensity={0.7} />
+                    <hemisphereLight
+                        skyColor="#b1e1ff"
+                        groundColor="#000000"
+                        intensity={0.7}
+                    />
 
                     <Bird />
                     <Sky isRotating={isRotating} />
@@ -102,11 +107,11 @@ const Home = () => {
                     src={!isPlayingMusic ? soundoff : soundon}
                     alt="sound"
                     className="w-10 h-10 cursor-pointer object-contain"
-                    onClick={()=>setIsPlayingMusic(!isPlayingMusic)}
+                    onClick={() => setIsPlayingMusic(!isPlayingMusic)}
                 />
             </div>
         </section>
-    )
-}
+    );
+};
 
-export default Home
+export default Home;
