@@ -3,6 +3,8 @@ import {
     myadegaran,
     yorkbuilding,
     matintaherzadeh,
+    roshan,
+    arnavision,
 } from "../assets/images";
 
 import {
@@ -179,13 +181,42 @@ export const skills = [
 
 export const experiences = [
     {
-        title: "English Teacher",
-        company_name: "Parsian Farhang",
-        icon: parsianFarhang,
-        iconBg: "#d3dbe8",
-        date: "September 2018 - September 2019",
+        title: "Freelance Web Developer",
+        company_name: "Independent Projects (Freelance)",
+        icon: matintaherzadeh,
+        iconBg: "#9e8895",
+        date: "October 2017 - Present",
         points: [
-            "Teaching English to beginner and intermediate learners with dedication and expertise at Parsian Farhang Language Institution for about a year.",
+            "Continuing my work as a freelance Web Developer, building dynamic and responsive websites.",
+            "Working with a broad range of technologies, including ASP.NET MVC and Core, ReactJS, MERN Stack, JavaScript, Tailwind CSS, Bootstrap, and Three.js.",
+            "Delivering high-quality, customized solutions tailored to clients' needs.",
+        ],
+    },
+    {
+        title: "Frontend Developer",
+        company_name: "Arena Vision",
+        icon: arnavision,
+        iconBg: "#f0eaff",
+        date: "May 2026 - September 2026",
+        points: [
+            "Translated Figma designs into responsive, accessible, and user-friendly interfaces.",
+            "Developed and maintained modern user interfaces using HTML, Sass, JavaScript, jQuery, Bootstrap, and Tailwind CSS.",
+            "Collaborated closely with designers and developers to write clean, maintainable, and responsive code.",
+            "Contributed to frontend implementation and UI development across various web projects and custom client solutions.",
+            "Contributed to the frontend development of commercial projects, including ArmanDent, Vetenam, and Benza.",
+        ],
+    },
+    {
+        title: "Frontend Developer Intern",
+        company_name: "Roshan",
+        icon: roshan,
+        iconBg: "#d3dbe8",
+        date: "April 2025 - June 2025",
+        points: [
+            'Worked on the frontend development of the "Ava" project, consuming backend APIs to retrieve and display data in the user interface.',
+            "Built responsive UI components using HTML, CSS, JavaScript, and React, with Redux for state management when needed.",
+            "Gained hands-on experience integrating frontend applications with backend services during a 250-hour internship.",
+            "Attended regular online progress meetings and reported work updates to the internship mentor throughout the program.",
         ],
     },
     {
@@ -193,30 +224,31 @@ export const experiences = [
         company_name: "myadegaran",
         icon: myadegaran,
         iconBg: "#78eb9a",
-        date: "November 2022 - April 2024",
+        date: "November 2022 - May 2024",
         points: [
-            "Throughout my tenure in a specialized environment, I held the sole responsibility as the primary WordPress developer for nearly one and a half years. This role demanded adept management and optimization of WordPress platforms to meet organizational objectives. My experience as the main developer honed not only my technical skills but also my ability to adapt and excel in diverse settings.",
+            "Worked as the primary WordPress developer for approximately one and a half years, taking full responsibility for managing and optimizing the platforms.",
+            "The role required strong technical skills and the ability to adapt and perform effectively in different environments.",
         ],
     },
-
     {
         title: "Content Writer",
         company_name: "yorkbuilding",
         icon: yorkbuilding,
         iconBg: "#e3e6e4",
-        date: "January 2023 - February 2023",
+        date: "December 2022 - March 2023",
         points: [
-            "During my brief experience, spanning nearly one month, as a freelance Content Writer for Canadian plumbing and house furniture companies, I tailored compelling content to meet industry standards. This involved creating SEO-friendly copy to enhance brand awareness and foster customer engagement.",
+            "Created compelling content as a freelance writer for Canadian plumbing and furniture companies during a short-term engagement.",
+            "Produced SEO-friendly copy to increase brand awareness and strengthen customer engagement.",
         ],
     },
     {
-        title: "Web Developer",
-        company_name: "-",
-        icon: matintaherzadeh,
-        iconBg: "#9e8895",
-        date: "October 2017 - until now",
+        title: "English Teacher",
+        company_name: "Parsian Farhang Language Institute",
+        icon: parsianFarhang,
+        iconBg: "#d3dbe8",
+        date: "September 2018 - September 2019",
         points: [
-            "Continuing my journey as a freelance Web Developer, I specialize in crafting dynamic websites using a diverse range of technologies such as ASP.NET MVC and Core, ReactJS, MERN Stack, JavaScript, C#, Bootstrap, jQuery, ThreeJS, and more. With a passion for innovative design and seamless functionality, I continue to deliver top-notch solutions tailored to clients' needs while maintaining an active presence in the freelance community.",
+            "Taught English to beginner and intermediate learners at Parsian Farhang Language Institute for approximately one year.",
         ],
     },
 ];
