@@ -51,8 +51,8 @@ const Contact = () => {
       showAlert({ show: true, text: 'Unfortunately, it failed to be sent', type: 'danger' })
     })
   };
-  const handleFocus = () => setCurrentAnimation('walk');
-  const handleBlur = () => setCurrentAnimation('idle');
+  const handleFocus = () => { if (!isLoading) setCurrentAnimation('walk'); };
+  const handleBlur = () => { if (!isLoading) setCurrentAnimation('idle'); };
 
   return (
     <section className="relative flex lg:flex-row flex-col max-container">
@@ -135,7 +135,7 @@ const Contact = () => {
 
           <Suspense fallback={<Loader />}>
             <Fox
-              currentAnimation={currentAnimation}
+              currentAnimation={isLoading ? 'hit' : currentAnimation}
               position={[0.6, 0.48, 0]}
               rotation={[6.35, -0.6, 0]}
               scale={[0.52, 0.52, 0.52]}
